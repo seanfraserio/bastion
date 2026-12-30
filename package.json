@@ -32,7 +32,7 @@
       "tar": "7.5.21",
       "protobufjs": "7.6.1",
       "vitest": ">=3.2.6 <4",
-      "@grpc/grpc-js": "1.14.5",
+      "@grpc/grpc-js": "1.14.7",
       "@opentelemetry/propagator-jaeger": "2.9.0",
       "browserslist": "4.28.7",
       "fast-uri": "3.1.9",
